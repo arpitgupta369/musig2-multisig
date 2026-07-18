@@ -1,0 +1,8 @@
+# No third-party dependencies.
+#
+# This project uses only the Python standard library:
+#   hashlib   - SHA-256 for tagged hashes
+#   secrets   - cryptographically secure RNG for keys and nonces
+#   dataclasses, typing - plumbing
+#
+# Requires Python 3.8+ (uses three-argument pow(x, -1, m) for modular inverse).
